@@ -1,0 +1,5 @@
+.night-watch/
+__pycache__/
+*.pyc
+.DS_Store
+*.py[cod]
